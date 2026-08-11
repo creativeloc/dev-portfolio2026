@@ -27,8 +27,8 @@ const ClientReview = () => {
   }
 
   return (
-    <div className="py-20 bg-cyan-50 dark:bg-gray-900">
-      <div className="w-[80%] mx-auto">
+    <div className="py-30 bg-cyan-50 dark:bg-gray-900">
+      <section id="testimonials" className="w-[80%] mx-auto">
         <SectionHeading
           title_1="Client"
           title_2="Reviews"
@@ -51,7 +51,7 @@ const ClientReview = () => {
             })}
           </Carousel>
         </div>
-      </div>
+      </section>
     </div>
   )
 }

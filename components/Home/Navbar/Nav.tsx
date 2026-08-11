@@ -33,10 +33,10 @@ const Nav = ({ openNav }: Props) => {
         <Logo />
         {/* Navlinks */}
         <div className="hidden lg:flex items-center space-x-10">
-          {Navlinks.map((link, index) => {
+          {Navlinks.map((link) => {
             return (
               <Link
-                key={index}
+                key={link.id}
                 href={link.href}
                 className="dark:text-white text-black hover:text-yellow-500 dark:hover:text-yellow-200 font-semibold transition-all duration-200"
               >
@@ -49,12 +49,13 @@ const Nav = ({ openNav }: Props) => {
         <div className="flex items-center space-x-4">
           {/* CV button */}
           <a
-            href="#_"
+            href="./public/my-resume.pdf"
+            download="Lawrence_Caulker's_Resume.pdf"
             className="box-border relative z-20 inline-flex items-center justify-center w-auto px-6 sm:px-8 py-3 overflow-hidden font-bold text-white transition-all duration-300 bg-indigo-600 rounded-md cursor-pointer group ring-offset-2 ring-1 ring-indigo-300 ring-offset-indigo-200 hover:ring-offset-indigo-500 ease focus:outline-none"
           >
             <span className="relative z-20 flex items-center space-x-2 text-sm">
               <Download className="w-4 h-4" />
-              <span>Download CV</span>
+              Download CV
             </span>
           </a>
           {/* Theme Toggler */}
