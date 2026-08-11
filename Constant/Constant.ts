@@ -1,9 +1,9 @@
 export const Navlinks = [
-  { name: "Home", href: "#" },
-  { name: "About", href: "#" },
-  { name: "Skills", href: "#" },
-  { name: "Projects", href: "#" },
-  { name: "Experience", href: "#" },
-  { name: "Testimonials", href: "#" },
-  { name: "Contact", href: "#" }
+  { id: 1, name: "Home", href: "#home" },
+  { id: 2, name: "About", href: "#about" },
+  { id: 3, name: "Skills", href: "#skills" },
+  { id: 4, name: "Projects", href: "#projects" },
+  { id: 5, name: "Experience", href: "#experience" },
+  { id: 6, name: "Testimonials", href: "#testimonials" },
+  { id: 7, name: "Contact", href: "#contact" }
 ]

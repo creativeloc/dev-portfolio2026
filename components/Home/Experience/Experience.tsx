@@ -4,7 +4,7 @@ import { Briefcase, GraduationCap } from "lucide-react"
 
 const Experience = () => {
   return (
-    <div className="py-16 bg-gray-100 dark:bg-gray-950">
+    <section id="experience" className="py-16 bg-gray-100 dark:bg-gray-950">
       <SectionHeading
         title_1="Education &"
         title_2="Experience"
@@ -66,7 +66,7 @@ const Experience = () => {
           )
         })}
       </div>
-    </div>
+    </section>
   )
 }
 export default Experience
