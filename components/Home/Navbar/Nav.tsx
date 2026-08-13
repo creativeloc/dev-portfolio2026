@@ -4,7 +4,7 @@ import ThemeToggler from "@/components/Helper/ThemeToggler"
 import { Navlinks } from "@/Constant/Constant"
 import { Download, MenuIcon } from "lucide-react"
 import Link from "next/link"
-import React, { useEffect, useState } from "react"
+import { useEffect, useState } from "react"
 
 type Props = {
   openNav: () => void

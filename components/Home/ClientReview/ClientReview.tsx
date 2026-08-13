@@ -34,7 +34,7 @@ const ClientReview = () => {
           title_2="Reviews"
           description="Checkout Our Client Reviews"
         />
-        <div className="mt-14">
+        <div className="mt-10">
           <Carousel
             responsive={responsive}
             infinite={true}

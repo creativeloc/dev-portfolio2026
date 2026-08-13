@@ -6,7 +6,7 @@ html {
 }
 
 section {
-  scroll-margin-top: 6rem; /* Adjust to match your header height */
+  scroll-margin-top: 8rem; /* Adjust to match your header height */
 }
 
 @custom-variant dark (&:is(.dark *));
